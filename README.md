@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Cindy Zong 👋
 
-<!--
-**CindyZxh/CindyZxh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master's student at **Northwestern University** (dual degree with **CUHK**, MSc in Applied Economics),
+building a career in **investment research** — applied econometrics, causal inference, and
+fundamental analysis across equities and fixed income.
 
-Here are some ideas to get you started:
+- 🔬 Previously: equity research @ Sinolink Securities · multi-asset research @ Fofund International (HK)
+- 📈 I like turning messy data into investment-relevant answers: event studies, survival models, DiD, stress tests
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/xinhui-zong) · xzon0008@outlook.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it shows |
+|---|---|
+| [Retention Offers in the Cancel Flow](https://github.com/CindyZxh/subscription-retention-causal-study) | Two-layer causal study (RCT + staggered DiD) on a 24,000-user panel: a retention offer cuts churn **−16.7 pp**, but induced gaming flips its net value from **+$7.5k to −$80k** per 1,000 offers |
+| [NYC Pretrial Bail & Remand Decisions](https://github.com/POL408-Team5/ny-pretrial-detention) | Team ML study of 500k NYC arraignments (2021–24): XGBoost predicts bail/remand at **AUC 0.937**, with fairness audits by race and anonymized judge-level residuals |
+| [Frontier: AI fast-track screening for SSI/SSDI claims](https://github.com/CindyZxh/disability-benefit-adjudication) | Team-built screening tool: an AI reader cites evidence from medical records, code verifies every quote, SSA rules decide — pre-registered evaluation, 0 AI denials by construction |
+
+## Toolbox
+
+`Python` `R` `Stata` `MATLAB` · `pandas` `statsmodels` `survival analysis` ·
+`Bloomberg` `Morningstar` `iFinD` `Refinitiv` · `Excel` `Tableau`
